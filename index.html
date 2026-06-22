@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <div id="mydiv">
+        <h1>Registration Form</h1>
+        
+        <label>Name : </label>
+        <input type="text" id="regName">
+        <br><br>
+        
+        <label>Gender : </label>
+        <input type="radio" name="Gender" value="Male">Male
+        <input type="radio" name="Gender" value="Female">Female
+        <br><br>
+        
+        <label>Email : </label>
+        <input type="email" id="regEmail">
+        <br><br>
+        
+        <label>Password : </label>
+        <input type="password" id="regPassword">
+        <br><br>
+        
+        <button id="submitBtn" onclick="saveData()">Submit</button>
+        <div id="successMsg" style="color: green; display: none;">Registration Successful!</div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
